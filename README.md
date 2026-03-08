@@ -1,4 +1,4 @@
-# I am Wilson Júnior
+# Hello, I am Wilson Júnior
 
 I am a passionate technologist enthusiast. My focus is to keep things as simple as possible, even when dealing with complex problems.
 
@@ -10,15 +10,13 @@ Skills:
 - Unix-like operating systems;
 - Google Cloud Platform (GCP);
 - Protocols of communication: HTTP2, GRPC and Restful APIs;
-- Software Architecture;
-- Cloud Native Systems at Scale;
+- Architecture of Cloud Native Systems at Scale;
 - Hands-on Technical Leadership & Mentoring
-- Brainstorming;
 - Facilitate creative sessions with the team to design code and databases;
 - Collaboration with self-managed teams;
 - Micro, high performance, distributed and scalable services;
 - Able to learn new technologies quickly;
 - Test Automation;
-- Infrastructure automation and observability systems;
+- Infrastructure and observability systems;
 
 I am also on Linkedin: https://www.linkedin.com/in/wilsonpjunior/
