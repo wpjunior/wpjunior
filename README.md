@@ -1,22 +1,18 @@
 # Hello, I am Wilson Júnior
 
-I am a passionate technologist enthusiast. My focus is to keep things as simple as possible, even when dealing with complex problems.
+I'm a software engineer with 10+ years of experience building and maintaining reliable, scalable platforms that help organizations deliver high-quality products. Self-taught, hands-on. Focused on keeping things as simple as possible, but not simpler, even when dealing with complex problems.
 
-I consider myself a self-taught engineer, a lifelong learner, and a pragmatic professional who values collaboration and trust. I am a hands-on engineer who enjoys leading by example, staying close to the code and supporting teams through real technical challenges.
 
 Skills:
-- Solid skills in Golang, Python and Javascript;
-- Spec-Driven Development;
-- Unix-like operating systems;
-- Google Cloud Platform (GCP);
-- Protocols of communication: HTTP2, GRPC and Restful APIs;
-- Architecture of Cloud Native Systems at Scale;
-- Hands-on Technical Leadership & Mentoring
-- Facilitate creative sessions with the team to design code and databases;
-- Collaboration with self-managed teams;
-- Micro, high performance, distributed and scalable services;
-- Able to learn new technologies quickly;
-- Test Automation;
-- Infrastructure and observability systems;
+- Internal developer platforms
+- AI-native development workflows
+- Cloud-native systems at scale
+- High-performance, distributed and scalable services
+- Infrastructure automation and observability systems
+- Safe rollout strategies: feature flags and canary releases
+- Collaboration with self-managed teams
+- Go, Python and JavaScript
+- Cloud computing: GCP and AWS
+- Linux performance tuning
 
 I am also on Linkedin: https://www.linkedin.com/in/wilsonpjunior/
